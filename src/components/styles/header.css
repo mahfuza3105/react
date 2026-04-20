@@ -1,0 +1,59 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Ultra&display=swap');
+
+body {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+.header {
+  display: flex;
+  width: 100%;
+  min-height: 700px; /* вместо фиксированной высоты */
+}
+
+/* текст */
+.header_text {
+  width: 50%;
+  background-color: #E7D4BE;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+/* картинка */
+.header_img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Тексты */
+.tex1 {
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.h1 {
+  font-size: 82px;
+  font-family: "Tinos", serif;
+  font-weight: 900;
+  
+  
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.tex2 {
+  font-size: 20px;
+  color: #444;
+  max-width: 420px;
+}

@@ -6,8 +6,10 @@ import Footer from "./parts/footer";
 const Home = () => {
   return (
     <div>
-        
-      <h2>hiiiiii</h2>
+      <Navbar />
+      <Header />
+      <Main />
+      <Footer />
     </div>
   );
 };

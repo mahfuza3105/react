@@ -1,8 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./components/home";
-import About from "./components/navbar/about";
-import Products from "./components/navbar/products";
-import Recipes from "./components/navbar/recipes";
+import "./App.css";
+import {About , Products , Recipes} from './pages'
 
 const routes = createBrowserRouter([
   {
@@ -22,6 +21,7 @@ const routes = createBrowserRouter([
     element: <Recipes />,
   }
 ]);
+
 
 function App() {
   return <RouterProvider router={routes} />;
