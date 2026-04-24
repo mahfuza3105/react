@@ -13,8 +13,10 @@ body {
 
 .header {
   display: flex;
-  width: 100%;
+  width: auto;
   min-height: 700px; /* вместо фиксированной высоты */
+  background-color: #E7D4BE;
+  justify-content: center;
 }
 
 /* текст */
@@ -29,7 +31,7 @@ body {
 
 /* картинка */
 .header_img {
-  width: 50%;
+  width: auto;
   height: auto;
   object-fit: cover;
 }

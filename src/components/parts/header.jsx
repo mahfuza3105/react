@@ -10,9 +10,12 @@ const Header = () => {
                 <h1 className="h1">Fresh
                     Bakery
                     Every Day </h1>
+                    
                     <p className="tex2">Even the all-powerful Pointing has no control about the blind texts it is an almost.</p>
+            
             </div>
             <img src={background} alt="Background" className="header_img" />
+            
         </div>
     )
     

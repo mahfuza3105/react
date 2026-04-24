@@ -8,9 +8,10 @@ const Main = () => {
       <div className="main-body">
         
         <div className="main-img">
-          <img src={Bread} alt="bread" className="img-top" />
           <img src={Bread2} alt="bread" className="img-bottom" />
-          <div className="blob"></div>
+          <img src={Bread} alt="bread" className="img-top" />
+          
+          
         </div>
 
         <div className="main-text">
